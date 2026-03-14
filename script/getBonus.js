@@ -31,5 +31,4 @@ document.getElementById('bonus-btn').addEventListener('click',function(){
     }
     return;
 
-
 })
